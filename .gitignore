@@ -1,0 +1,5 @@
+# build artifacts
+gpu
+*.o
+*.out
+.DS_Store
